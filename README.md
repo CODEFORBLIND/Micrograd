@@ -1,4 +1,4 @@
-# Micrograd from Scratch 🧠
+# Micrograd from Scratch 
 
 A Python implementation of a scalar-valued autograd engine and neural network library, built entirely from scratch in a Jupyter Notebook. This project focuses on understanding the core mechanics of backpropagation and how gradients flow through computational graphs.
 
