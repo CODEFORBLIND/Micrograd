@@ -41,8 +41,3 @@ jupyter notebook
 
 4. Open `micrograd_from_scratch.ipynb` and execute the cells to see the backpropagation engine in action.
 
-
-
-```
-
-```
