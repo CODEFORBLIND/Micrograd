@@ -2,7 +2,7 @@
 
 **A lightweight, scalar-valued autograd engine and neural network library built entirely in Python.**
 
-## 📖 Overview
+## Overview
 
 Deep learning frameworks like PyTorch and TensorFlow can often feel like black boxes. **Micrograd from Scratch** strips away the complexity of high-performance tensor operations to reveal the fundamental calculus at the heart of modern AI.
 
